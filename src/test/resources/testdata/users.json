@@ -1,0 +1,16 @@
+[
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "firstName": "Ravi",
+    "lastName": "Varma",
+    "postalCode": "500001"
+  },
+  {
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "firstName": "Priya",
+    "lastName": "Sharma",
+    "postalCode": "560001"
+  }
+]

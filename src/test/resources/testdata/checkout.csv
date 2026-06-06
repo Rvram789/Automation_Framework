@@ -1,0 +1,4 @@
+username,password,firstName,lastName,postalCode,productName
+standard_user,secret_sauce,Ravi,Varma,500001,Sauce Labs Backpack
+standard_user,secret_sauce,Ravi,Varma,500001,Sauce Labs Bike Light
+standard_user,secret_sauce,Ravi,Varma,500001,Sauce Labs Fleece Jacket

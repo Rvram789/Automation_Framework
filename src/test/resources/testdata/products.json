@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Sauce Labs Backpack",
+    "sortOption": "Name (A to Z)",
+    "expectedPrice": "$29.99"
+  },
+  {
+    "name": "Sauce Labs Bike Light",
+    "sortOption": "Price (low to high)",
+    "expectedPrice": "$9.99"
+  },
+  {
+    "name": "Sauce Labs Fleece Jacket",
+    "sortOption": "Price (high to low)",
+    "expectedPrice": "$49.99"
+  }
+]
